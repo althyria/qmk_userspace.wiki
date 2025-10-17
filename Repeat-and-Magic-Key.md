@@ -96,8 +96,7 @@ Type: "y" + Magic → "ys" (avoiding SFB)
 ```
 Type: "count +" + Magic → "count +="
 Type: "{}" + Magic → "{│}" (cursor inside)
-Type: "../" → "." + Repeat
-Type: "../../" → "." + Repeat + Repeat
+Type: "array[" + Magic → "array[│]"
 ```
 
 ## Reference
